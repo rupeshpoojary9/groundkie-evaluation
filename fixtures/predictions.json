@@ -1,0 +1,62 @@
+{
+  "example": {
+    "fields": [
+      {
+        "name": "gross",
+        "valid": true,
+        "state": "PRESENT",
+        "text": "12.30",
+        "units": [
+          "u1"
+        ]
+      },
+      {
+        "name": "discount",
+        "valid": true,
+        "state": "ABSENT",
+        "text": "",
+        "units": []
+      }
+    ],
+    "line_items": {
+      "rows": [
+        {
+          "cells": {
+            "label": {
+              "state": "PRESENT",
+              "text": "Service",
+              "units": [
+                "u4"
+              ]
+            },
+            "amount": {
+              "state": "PRESENT",
+              "text": "8.30",
+              "units": [
+                "u7"
+              ]
+            }
+          }
+        },
+        {
+          "cells": {
+            "label": {
+              "state": "PRESENT",
+              "text": "Parts",
+              "units": [
+                "u6"
+              ]
+            },
+            "amount": {
+              "state": "PRESENT",
+              "text": "4.00",
+              "units": [
+                "u5"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
